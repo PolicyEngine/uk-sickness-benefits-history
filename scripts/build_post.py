@@ -65,7 +65,7 @@ RATES_ROWS = [
     ("UC standard allowance and health element, aged 25 or over (April 2013)", "Universal credit",
      "DERIVED total: single 25+, standard allowance + with LCWRA (standard rate) (weekly equivalent)", "2013-04", "RPI",
      "DWP benefit rates, April 2013", "https://assets.publishing.service.gov.uk/media/5a7c72e840f0b626628ac231/benefit-rates.csv"),
-    ("ESA support group, aged 25 or over (2026-27)", "Employment and support allowance",
+    ("ESA support group, new style, aged 25 or over (2026-27)", "Employment and support allowance",
      "DERIVED total: single 25+, support group", "2026-04", "RPI",
      "DWP benefit rates 2026-27", "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027"),
     ("UC standard allowance and health element, aged 25 or over, claim from before April 2026 (2026-27)", "Universal credit",

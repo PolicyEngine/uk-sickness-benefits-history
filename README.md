@@ -6,7 +6,7 @@ Data and code behind PolicyEngine's post _Sickness and disability benefits in Gr
 
 | Path | What it holds |
 | ---- | ------------- |
-| `data/processed/benefits_counted.csv` | The 18 benefits counted in the post (Table 1 and Figure 1): type, the dates each opened and closed to new claims, legislation, and the primary source for each date |
+| `data/processed/benefits_counted.csv` | The 16 benefits counted in the post (Table 1 and Figure 1): type, the dates each opened and closed to new claims, legislation, and the primary source for each date |
 | `data/processed/timeline_all.csv`, `notes/timeline_sources.md` | Every benefit and reform checked, including those the count leaves out, with the source, quote or location, and status of each fact |
 | `data/processed/data_spending.csv` | Spending by benefit, £ million cash and % of GDP, 1948-49 to 2031-32 (outturn to 2025-26) |
 | `data/processed/data_caseload.csv` | Average caseloads by benefit, thousands |

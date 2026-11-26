@@ -179,11 +179,9 @@ Compiled 26 November 2026. Every URL below was fetched during this session, and 
   - SI 1982/893, Schedule: "Sections 1 to 6, 8 to 25 and 27 and Schedules 1 to 3 Statutory sick pay 6th April 1983": https://www.legislation.gov.uk/uksi/1982/893/made
   - The Statutory Sick Pay (General) Regulations 1982 (SI 1982/894), reg. 1: "shall come into operation on 6th April 1983": https://www.legislation.gov.uk/uksi/1982/894/regulation/1/made
   - Hugh Rossi: "The statutory sick pay scheme will be introduced on 6 April". HC Deb 15 March 1983, https://api.parliament.uk/historic-hansard/commons/1983/mar/15/statutory-sick-pay-scheme
-- **Rates and duration at introduction:** **VERIFIED.** Section 7(1) sets three earnings-related weekly rates:
-  - £37 where normal weekly earnings were at least £60;
-  - £31 where they were £45 to £60;
-  - £25 otherwise.
-  - Section 5(4) sets the entitlement limit at "eight times the appropriate weekly rate", which is 8 weeks.
+- **Rates as enacted (not paid):** section 7(1) of the 1982 Act set three earnings-related weekly rates: £37 where normal weekly earnings were at least £60; £31 where they were £45 to £60; £25 otherwise. **VERIFIED.**
+- **Rates at introduction (6 April 1983):** **VERIFIED.** The Statutory Sick Pay Up-rating Order 1982 raised the rates before the scheme began: £40.25 for earnings of £65 or more a week, £33.75 for £48.50 to £65, and £27.20 from the lower earnings limit (£32.50 from 6 April 1983) to £48.50. HL Deb 25 January 1983 vol 438 cc131-6, https://api.parliament.uk/historic-hansard/lords/1983/jan/25/statutory-sick-pay-up-rating-order-1982
+- **Duration at introduction:** **VERIFIED.** Section 5(2) caps entitlement, against any one employer, in "any one period of entitlement, or tax year"; s.5(4) sets the entitlement limit at "eight times the appropriate weekly rate", so eight weeks' worth of SSP.
 - **Extension to 28 weeks:** 6 April 1986. **VERIFIED.**
   - Social Security Act 1985 (c. 53), s.18(1), substitutes "28" for "eight" in s.5(4) of the 1982 Act: https://www.legislation.gov.uk/ukpga/1985/53/pdfs/ukpga_19850053_en.pdf
   - Prospective: the Bill extends liability "from 8 to 28 weeks with effect from 6 April 1986". HC Deb 4 February 1985 vol 72 c451W, https://api.parliament.uk/historic-hansard/written-answers/1985/feb/04/statutory-sick-pay
@@ -235,14 +233,11 @@ Compiled 26 November 2026. Every URL below was fetched during this session, and 
 - **Legislation:** Social Security (Incapacity for Work) Act 1994 (c. 18), Royal Assent 5 July 1994. The long title reads: "provide for incapacity benefit in place of sickness benefit and invalidity benefit". **VERIFIED.** https://www.legislation.gov.uk/ukpga/1994/18/enacted
 - **"All work test":** s.5 inserted s.171C into the Contributions and Benefits Act, "The all work test", alongside s.171B "The own occupation test". **VERIFIED.**
 - **First payable:** 13 April 1995. **VERIFIED.** The Social Security (Incapacity for Work) Act 1994 (Commencement) Order 1994 (SI 1994/2926), art. 2(2)(b) and (4), brings the Part II and IV provisions into force on 13 April 1995. Part II includes s.2 (rate of incapacity benefit) and s.5 (test of incapacity). https://www.legislation.gov.uk/uksi/1994/2926/made
-- **Rates at introduction:** **VERIFIED.**
-  - Short-term incapacity benefit: lower rate £43.45, higher rate £52.50.
-  - Long-term incapacity benefit: £57.60.
-  - Source: s.2(2) of the 1994 Act, amending SSCBA 1992 Sch. 4.
+- **Rates at introduction (13 April 1995):** **VERIFIED.** Short-term lower rate £44.40, short-term higher rate £52.50, long-term rate £58.85 (excluding age additions). Source: DWP Abstract of benefit rate statistics 2025, Table 26. The 1994 Act's s.2(2) figures (£43.45 and £57.60, amending SSCBA 1992 Sch. 4) are the rates as enacted, which up-rating replaced before the benefit began.
 - **Closed to new claims:** 27 October 2008. **VERIFIED.**
   - The Employment and Support Allowance (Transitional Provisions) Regulations 2008 (SI 2008/795), reg. 2(1): a claim for incapacity benefit made for a period from the appointed day "is to be treated as a claim for an employment and support allowance". There are linking-rule exceptions. https://www.legislation.gov.uk/uksi/2008/795/made
   - The appointed day is 27 October 2008 (§13).
-- **Migration to ESA:** reassessment from March 2011, with conversions "largely between January 2011 and October 2014". DWP official statistics, URL in §7. **VERIFIED.** gov.uk still says IB "is being replaced with Employment and Support Allowance": https://www.gov.uk/incapacity-benefit
+- **Migration to ESA:** DWP reassessed existing IB and SDA claimants for ESA from 2011, and most had moved by 2014. DWP's ESA underpayments statistics (URL in §7) give conversions to contributory ESA "largely between January 2011 and October 2014"; that figure covers only those moved to contributory ESA. **VERIFIED.** gov.uk still says IB "is being replaced with Employment and Support Allowance": https://www.gov.uk/incapacity-benefit
 - **Coverage:** GB.
 
 ---

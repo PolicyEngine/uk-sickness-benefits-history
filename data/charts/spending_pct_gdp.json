@@ -1,7 +1,7 @@
 {
   "type": "bar",
   "title": "Figure 2: Spending on sickness and disability benefits as a share of GDP, 1948-49 to 2025-26",
-  "subtitle": "Great Britain; England and Wales for AA, DLA, PIP, SDA and IIDB from 2020-21",
+  "subtitle": "Great Britain. Series breaks: industrial injuries shown from 1970-71, UC from 2019-20, Scotland left out for AA, DLA, PIP, SDA and IIDB from 2020-21",
   "xKey": "year",
   "series": [
     {

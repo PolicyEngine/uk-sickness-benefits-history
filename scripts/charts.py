@@ -79,7 +79,7 @@ for fy in years:
     rc, rg = {"year": fy}, {"year": fy}
     for g in GROUPS:
         if g in present[fy]:
-            rc[g] = round(cash[fy][g])  # £ million
+            rc[g] = round(cash[fy][g] / 1000, 3)  # £ billion
             rg[g] = round(cash[fy][g] / gdp[fy] * 100, 3)
     rows_cash.append(rc)
     rows_gdp.append(rg)
@@ -89,7 +89,7 @@ series = [{"key": g, "name": GROUP_NAMES[g], "color": COLORS[g]} for g in GROUPS
 spec_gdp = {
     "type": "bar",
     "title": "Figure 2: Spending on sickness and disability benefits as a share of GDP, 1948-49 to 2025-26",
-    "subtitle": "Great Britain; England and Wales for AA, DLA, PIP, SDA and IIDB from 2020-21",
+    "subtitle": "Great Britain. Series breaks: industrial injuries shown from 1970-71, UC from 2019-20, Scotland left out for AA, DLA, PIP, SDA and IIDB from 2020-21",
     "xKey": "year",
     "series": series,
     "data": rows_gdp,
@@ -102,10 +102,10 @@ spec_gdp = {
 spec_cash = dict(spec_gdp)
 spec_cash.update({
     "title": "Figure 3: Spending on sickness and disability benefits in cash terms, 1948-49 to 2025-26",
-    "subtitle": "Not adjusted for inflation. Great Britain; England and Wales for AA, DLA, PIP, SDA and IIDB from 2020-21",
+    "subtitle": "Not adjusted for inflation. Great Britain. Series breaks: industrial injuries shown from 1970-71, UC from 2019-20, Scotland left out for AA, DLA, PIP, SDA and IIDB from 2020-21",
     "data": rows_cash,
-    "yLabel": "£ million, cash",
-    "format": {"decimals": 0, "prefix": "£", "suffix": "m", "separator": True},
+    "yLabel": "£ billion, cash",
+    "format": {"decimals": 2, "prefix": "£", "suffix": "bn"},
     "source": "DWP benefit expenditure and caseload tables, Autumn Budget 2026, Table 1a",
 })
 
