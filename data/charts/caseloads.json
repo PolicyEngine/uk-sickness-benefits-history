@@ -1,0 +1,527 @@
+{
+  "type": "bar",
+  "title": "Figure 4: Average caseload by benefit, 1973-74 to 2025-26",
+  "subtitle": "Thousands, average over the financial year; choose a benefit",
+  "xKey": "year",
+  "series": [
+    {
+      "key": "sb",
+      "name": "Sickness Benefit",
+      "color": "primary"
+    },
+    {
+      "key": "ivb",
+      "name": "Invalidity Benefit",
+      "color": "primary"
+    },
+    {
+      "key": "ib",
+      "name": "Incapacity Benefit",
+      "color": "primary"
+    },
+    {
+      "key": "sda",
+      "name": "Severe Disablement Allowance",
+      "color": "primary"
+    },
+    {
+      "key": "esa",
+      "name": "ESA",
+      "color": "primary"
+    },
+    {
+      "key": "uch",
+      "name": "UC with health conditions (benefit units)",
+      "color": "primary"
+    },
+    {
+      "key": "aa",
+      "name": "Attendance Allowance",
+      "color": "primary"
+    },
+    {
+      "key": "moba",
+      "name": "Mobility Allowance",
+      "color": "primary"
+    },
+    {
+      "key": "dla",
+      "name": "DLA",
+      "color": "primary"
+    },
+    {
+      "key": "pip",
+      "name": "PIP",
+      "color": "primary"
+    },
+    {
+      "key": "iib",
+      "name": "Industrial injuries benefits",
+      "color": "primary"
+    }
+  ],
+  "data": [
+    {
+      "year": "1973-74",
+      "aa": 143
+    },
+    {
+      "year": "1974-75",
+      "aa": 170
+    },
+    {
+      "year": "1975-76",
+      "aa": 193
+    },
+    {
+      "year": "1976-77",
+      "sda": 103,
+      "aa": 217,
+      "moba": 34
+    },
+    {
+      "year": "1977-78",
+      "sda": 107,
+      "aa": 243,
+      "moba": 55
+    },
+    {
+      "year": "1978-79",
+      "sb": 552,
+      "ivb": 586,
+      "sda": 116,
+      "aa": 264,
+      "moba": 75
+    },
+    {
+      "year": "1979-80",
+      "sb": 506,
+      "ivb": 613,
+      "sda": 153,
+      "aa": 278,
+      "moba": 105
+    },
+    {
+      "year": "1980-81",
+      "sb": 449,
+      "ivb": 643,
+      "sda": 178,
+      "aa": 314,
+      "moba": 147
+    },
+    {
+      "year": "1981-82",
+      "sb": 444,
+      "ivb": 710,
+      "sda": 186,
+      "aa": 350,
+      "moba": 177
+    },
+    {
+      "year": "1982-83",
+      "sb": 437,
+      "ivb": 754,
+      "sda": 196,
+      "aa": 388,
+      "moba": 214
+    },
+    {
+      "year": "1983-84",
+      "sb": 327,
+      "ivb": 796,
+      "sda": 209,
+      "aa": 441,
+      "moba": 263
+    },
+    {
+      "year": "1984-85",
+      "sb": 242,
+      "ivb": 861,
+      "sda": 236,
+      "aa": 507,
+      "moba": 314
+    },
+    {
+      "year": "1985-86",
+      "sb": 233,
+      "ivb": 921,
+      "sda": 254,
+      "aa": 562,
+      "moba": 367
+    },
+    {
+      "year": "1986-87",
+      "sb": 215,
+      "ivb": 974,
+      "sda": 257,
+      "aa": 611,
+      "moba": 422
+    },
+    {
+      "year": "1987-88",
+      "sb": 206,
+      "ivb": 1067,
+      "sda": 258,
+      "aa": 677,
+      "moba": 474
+    },
+    {
+      "year": "1988-89",
+      "sb": 217,
+      "ivb": 1178,
+      "sda": 267,
+      "aa": 737,
+      "moba": 520
+    },
+    {
+      "year": "1989-90",
+      "sb": 222,
+      "ivb": 1300,
+      "sda": 277,
+      "aa": 798,
+      "moba": 565
+    },
+    {
+      "year": "1990-91",
+      "sb": 232,
+      "ivb": 1441,
+      "sda": 286,
+      "aa": 875,
+      "moba": 607
+    },
+    {
+      "year": "1991-92",
+      "sb": 253,
+      "ivb": 1623,
+      "sda": 296,
+      "aa": 988,
+      "moba": 654,
+      "iib": 229
+    },
+    {
+      "year": "1992-93",
+      "sb": 276,
+      "ivb": 1826,
+      "sda": 307,
+      "aa": 890,
+      "dla": 1045,
+      "iib": 236
+    },
+    {
+      "year": "1993-94",
+      "sb": 283,
+      "ivb": 1990,
+      "sda": 321,
+      "aa": 962,
+      "dla": 1286,
+      "iib": 248
+    },
+    {
+      "year": "1994-95",
+      "sb": 286,
+      "ivb": 2142,
+      "sda": 337,
+      "aa": 1046,
+      "dla": 1466,
+      "iib": 256
+    },
+    {
+      "year": "1995-96",
+      "ib": 2490,
+      "sda": 358,
+      "aa": 1268,
+      "dla": 1669,
+      "iib": 268
+    },
+    {
+      "year": "1996-97",
+      "ib": 2455,
+      "sda": 364,
+      "aa": 1298,
+      "dla": 1846,
+      "iib": 275
+    },
+    {
+      "year": "1997-98",
+      "ib": 2437,
+      "sda": 376,
+      "aa": 1365,
+      "dla": 2004,
+      "iib": 359
+    },
+    {
+      "year": "1998-99",
+      "ib": 2371,
+      "sda": 378,
+      "aa": 1404,
+      "dla": 2092,
+      "iib": 369
+    },
+    {
+      "year": "1999-00",
+      "ib": 2354,
+      "sda": 377,
+      "aa": 1434,
+      "dla": 2165,
+      "iib": 374
+    },
+    {
+      "year": "2000-01",
+      "ib": 2391,
+      "sda": 376,
+      "aa": 1464,
+      "dla": 2255,
+      "iib": 373
+    },
+    {
+      "year": "2001-02",
+      "ib": 2430,
+      "sda": 367,
+      "aa": 1495,
+      "dla": 2368,
+      "iib": 368
+    },
+    {
+      "year": "2002-03",
+      "ib": 2483,
+      "sda": 331,
+      "aa": 1510,
+      "dla": 2490,
+      "iib": 354
+    },
+    {
+      "year": "2003-04",
+      "ib": 2504,
+      "sda": 315,
+      "aa": 1547,
+      "dla": 2607,
+      "iib": 353
+    },
+    {
+      "year": "2004-05",
+      "ib": 2510,
+      "sda": 301,
+      "aa": 1589,
+      "dla": 2701,
+      "iib": 352
+    },
+    {
+      "year": "2005-06",
+      "ib": 2475,
+      "sda": 288,
+      "aa": 1629,
+      "dla": 2777,
+      "iib": 349
+    },
+    {
+      "year": "2006-07",
+      "ib": 2443,
+      "sda": 275,
+      "aa": 1666,
+      "dla": 2852,
+      "iib": 345
+    },
+    {
+      "year": "2007-08",
+      "ib": 2415,
+      "sda": 263,
+      "aa": 1700,
+      "dla": 2941,
+      "iib": 341
+    },
+    {
+      "year": "2008-09",
+      "ib": 2332,
+      "sda": 251,
+      "esa": 136,
+      "aa": 1737,
+      "dla": 3034,
+      "iib": 336
+    },
+    {
+      "year": "2009-10",
+      "ib": 2031,
+      "sda": 240,
+      "esa": 391,
+      "aa": 1776,
+      "dla": 3133,
+      "iib": 333
+    },
+    {
+      "year": "2010-11",
+      "ib": 1827,
+      "sda": 230,
+      "esa": 579,
+      "aa": 1782,
+      "dla": 3205,
+      "iib": 334
+    },
+    {
+      "year": "2011-12",
+      "ib": 1577,
+      "sda": 220,
+      "esa": 811,
+      "aa": 1756,
+      "dla": 3253,
+      "iib": 330
+    },
+    {
+      "year": "2012-13",
+      "ib": 965,
+      "sda": 211,
+      "esa": 1365,
+      "aa": 1710,
+      "dla": 3307,
+      "iib": 324
+    },
+    {
+      "year": "2013-14",
+      "ib": 366,
+      "sda": 198,
+      "esa": 1912,
+      "aa": 1641,
+      "dla": 3307,
+      "pip": 13,
+      "iib": 326
+    },
+    {
+      "year": "2014-15",
+      "ib": 133,
+      "sda": 163,
+      "esa": 2235,
+      "aa": 1617,
+      "dla": 3214,
+      "pip": 200,
+      "iib": 320
+    },
+    {
+      "year": "2015-16",
+      "ib": 74,
+      "sda": 113,
+      "esa": 2356,
+      "aa": 1603,
+      "dla": 3015,
+      "pip": 594,
+      "iib": 313
+    },
+    {
+      "year": "2016-17",
+      "ib": 52,
+      "sda": 58,
+      "esa": 2381,
+      "aa": 1594,
+      "dla": 2628,
+      "pip": 1056,
+      "iib": 305
+    },
+    {
+      "year": "2017-18",
+      "ib": 40,
+      "sda": 33,
+      "esa": 2326,
+      "aa": 1578,
+      "dla": 2126,
+      "pip": 1558,
+      "iib": 296
+    },
+    {
+      "year": "2018-19",
+      "ib": 32,
+      "sda": 27,
+      "esa": 2168,
+      "aa": 1570,
+      "dla": 1789,
+      "pip": 1919,
+      "iib": 288
+    },
+    {
+      "year": "2019-20",
+      "ib": 26,
+      "sda": 18,
+      "esa": 1961,
+      "uch": 588,
+      "aa": 1587,
+      "dla": 1554,
+      "pip": 2213,
+      "iib": 280
+    },
+    {
+      "year": "2020-21",
+      "ib": 23,
+      "sda": 15,
+      "esa": 1875,
+      "uch": 816,
+      "aa": 1382,
+      "dla": 1232,
+      "pip": 2360,
+      "iib": 239
+    },
+    {
+      "year": "2021-22",
+      "ib": 21,
+      "sda": 13,
+      "esa": 1769,
+      "uch": 1183,
+      "aa": 1373,
+      "dla": 1206,
+      "pip": 2564,
+      "iib": 231
+    },
+    {
+      "year": "2022-23",
+      "ib": 19,
+      "sda": 12,
+      "esa": 1663,
+      "uch": 1502,
+      "aa": 1420,
+      "dla": 1214,
+      "pip": 2875,
+      "iib": 223
+    },
+    {
+      "year": "2023-24",
+      "ib": 17,
+      "sda": 10,
+      "esa": 1573,
+      "uch": 1835,
+      "aa": 1518,
+      "dla": 1242,
+      "pip": 3210,
+      "iib": 215
+    },
+    {
+      "year": "2024-25",
+      "ib": 15,
+      "sda": 9,
+      "esa": 1437,
+      "uch": 2276,
+      "aa": 1645,
+      "dla": 1300,
+      "pip": 3584,
+      "iib": 207
+    },
+    {
+      "year": "2025-26",
+      "ib": 13,
+      "sda": 8,
+      "esa": 964,
+      "uch": 3137,
+      "aa": 1755,
+      "dla": 1374,
+      "pip": 3880,
+      "iib": 199
+    }
+  ],
+  "valueLabels": false,
+  "legend": false,
+  "yLabel": "Thousands",
+  "format": {
+    "decimals": 0,
+    "separator": true
+  },
+  "select": {
+    "label": "Benefit",
+    "default": "aa"
+  },
+  "source": "DWP benefit expenditure and caseload tables, Autumn Budget 2026"
+}

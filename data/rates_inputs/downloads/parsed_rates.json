@@ -1,0 +1,2392 @@
+{
+ "rates_archive/benefitrates2011.txt": {
+  "kind": "pdf",
+  "prev": "2010-11",
+  "cur": "2011-12",
+  "items": {
+   "aa_higher": {
+    "line": 15,
+    "text": "higher rate 71.40 73.60",
+    "nums": [
+     "71.40",
+     "73.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 16,
+    "text": "lower rate 47.80 49.30",
+    "nums": [
+     "47.80",
+     "49.30"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 284,
+    "text": "Highest 71.40 73.60",
+    "nums": [
+     "71.40",
+     "73.60"
+    ]
+   },
+   "pip_dl_enhanced": null,
+   "esa_pa_25plus": {
+    "line": 389,
+    "text": "25 or over 65.45 67.50",
+    "nums": [
+     "65.45",
+     "67.50"
+    ]
+   },
+   "esa_wrac": {
+    "line": 432,
+    "text": "Work-related Activity 25.95 26.75",
+    "nums": [
+     "25.95",
+     "26.75"
+    ]
+   },
+   "esa_support": {
+    "line": 433,
+    "text": "Support 31.40 32.35",
+    "nums": [
+     "31.40",
+     "32.35"
+    ]
+   },
+   "ib_longterm": {
+    "line": 499,
+    "text": "Long-term Incapacity Benefit 91.40 94.25",
+    "nums": [
+     "91.40",
+     "94.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": null,
+   "uc_lcw_month": null,
+   "uc_lcwra_month": null
+  }
+ },
+ "rates_archive/benefitrates2012.txt": {
+  "kind": "pdf",
+  "prev": "2011-12",
+  "cur": "2012-13",
+  "items": {
+   "aa_higher": {
+    "line": 11,
+    "text": "higher rate 73.60 77.45",
+    "nums": [
+     "73.60",
+     "77.45"
+    ]
+   },
+   "aa_lower": {
+    "line": 12,
+    "text": "lower rate 49.30 51.85",
+    "nums": [
+     "49.30",
+     "51.85"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 270,
+    "text": "Highest 73.60 77.45",
+    "nums": [
+     "73.60",
+     "77.45"
+    ]
+   },
+   "pip_dl_enhanced": null,
+   "esa_pa_25plus": {
+    "line": 375,
+    "text": "25 or over 67.50 71.00",
+    "nums": [
+     "67.50",
+     "71.00"
+    ]
+   },
+   "esa_wrac": {
+    "line": 415,
+    "text": "Work-related Activity 26.75 28.15",
+    "nums": [
+     "26.75",
+     "28.15"
+    ]
+   },
+   "esa_support": {
+    "line": 416,
+    "text": "Support 32.35 34.05",
+    "nums": [
+     "32.35",
+     "34.05"
+    ]
+   },
+   "ib_longterm": {
+    "line": 492,
+    "text": "Long-term Incapacity Benefit 94.25 99.15",
+    "nums": [
+     "94.25",
+     "99.15"
+    ]
+   },
+   "uc_sa_single_25plus_month": null,
+   "uc_lcw_month": null,
+   "uc_lcwra_month": null
+  }
+ },
+ "rates/2014-15.txt": {
+  "kind": "pdf",
+  "prev": "2013-14",
+  "cur": "2014-15",
+  "items": {
+   "aa_higher": {
+    "line": 7,
+    "text": "higher rate 79.15 81.30",
+    "nums": [
+     "79.15",
+     "81.30"
+    ]
+   },
+   "aa_lower": {
+    "line": 8,
+    "text": "lower rate 53.00 54.45",
+    "nums": [
+     "53.00",
+     "54.45"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 190,
+    "text": "Highest 79.15 81.30",
+    "nums": [
+     "79.15",
+     "81.30"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 612,
+    "text": "Enhanced 79.15 81.30",
+    "nums": [
+     "79.15",
+     "81.30"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 296,
+    "text": "25 or over 71.70 72.40",
+    "nums": [
+     "71.70",
+     "72.40"
+    ]
+   },
+   "esa_wrac": {
+    "line": 336,
+    "text": "Work-related Activity 28.45 28.75",
+    "nums": [
+     "28.45",
+     "28.75"
+    ]
+   },
+   "esa_support": {
+    "line": 337,
+    "text": "Support 34.80 35.75",
+    "nums": [
+     "34.80",
+     "35.75"
+    ]
+   },
+   "ib_longterm": {
+    "line": 406,
+    "text": "Long-term Incapacity Benefit 101.35 104.10",
+    "nums": [
+     "101.35",
+     "104.10"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 704,
+    "text": "Single 25 or over 311.55 314.67",
+    "nums": [
+     "311.55",
+     "314.67"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 714,
+    "text": "Limited Capability for Work element 123.62 124.86",
+    "nums": [
+     "123.62",
+     "124.86"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 715,
+    "text": "Limited Capability for Work and Work-Related Activity element 303.66 311.86",
+    "nums": [
+     "303.66",
+     "311.86"
+    ]
+   }
+  }
+ },
+ "rates/2015-16.txt": {
+  "kind": "pdf",
+  "prev": "2014-15",
+  "cur": "2015-16",
+  "items": {
+   "aa_higher": {
+    "line": 7,
+    "text": "higher rate 81.30 82.30",
+    "nums": [
+     "81.30",
+     "82.30"
+    ]
+   },
+   "aa_lower": {
+    "line": 8,
+    "text": "lower rate 54.45 55.10",
+    "nums": [
+     "54.45",
+     "55.10"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 179,
+    "text": "Highest 81.30 82.30",
+    "nums": [
+     "81.30",
+     "82.30"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 586,
+    "text": "Enhanced 81.30 82.30",
+    "nums": [
+     "81.30",
+     "82.30"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 280,
+    "text": "25 or over 72.40 73.10",
+    "nums": [
+     "72.40",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 320,
+    "text": "Work-related Activity 28.75 29.05",
+    "nums": [
+     "28.75",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 321,
+    "text": "Support 35.75 36.20",
+    "nums": [
+     "35.75",
+     "36.20"
+    ]
+   },
+   "ib_longterm": {
+    "line": 385,
+    "text": "Long-term Incapacity Benefit 104.10 105.35",
+    "nums": [
+     "104.10",
+     "105.35"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 679,
+    "text": "Single 25 or over 314.67 317.82",
+    "nums": [
+     "314.67",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 689,
+    "text": "Limited Capabilty for Work element 124.86 126.11",
+    "nums": [
+     "124.86",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 690,
+    "text": "Limited Capabilty for Work and Work-Related Activity element 311.86 315.60",
+    "nums": [
+     "311.86",
+     "315.60"
+    ]
+   }
+  }
+ },
+ "rates/2016-17.txt": {
+  "kind": "pdf",
+  "prev": "2015-16",
+  "cur": "2016-17",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "higher rate 82.30 82.30",
+    "nums": [
+     "82.30",
+     "82.30"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "lower rate 55.10 55.10",
+    "nums": [
+     "55.10",
+     "55.10"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 158,
+    "text": "Highest 82.30 82.30",
+    "nums": [
+     "82.30",
+     "82.30"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 510,
+    "text": "Enhanced 82.30 82.30",
+    "nums": [
+     "82.30",
+     "82.30"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 246,
+    "text": "25 or over 73.10 73.10",
+    "nums": [
+     "73.10",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 284,
+    "text": "Work-related Activity 29.05 29.05",
+    "nums": [
+     "29.05",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 285,
+    "text": "Support 36.20 36.20",
+    "nums": [
+     "36.20",
+     "36.20"
+    ]
+   },
+   "ib_longterm": {
+    "line": 339,
+    "text": "Long-term Incapacity Benefit 105.35 105.35",
+    "nums": [
+     "105.35",
+     "105.35"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 597,
+    "text": "Single 25 or over 317.82 317.82",
+    "nums": [
+     "317.82",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 607,
+    "text": "Limited Capability for Work element 126.11 126.11",
+    "nums": [
+     "126.11",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 608,
+    "text": "Limited Capability for Work and Work-Related Activity element 315.60 315.60",
+    "nums": [
+     "315.60",
+     "315.60"
+    ]
+   }
+  }
+ },
+ "rates/2017-18.txt": {
+  "kind": "pdf",
+  "prev": "2016-17",
+  "cur": "2017-18",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "higher rate 82.30 83.10",
+    "nums": [
+     "82.30",
+     "83.10"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "lower rate 55.10 55.65",
+    "nums": [
+     "55.10",
+     "55.65"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 203,
+    "text": "Highest 82.30 83.10",
+    "nums": [
+     "82.30",
+     "83.10"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 566,
+    "text": "Enhanced 82.30 83.10",
+    "nums": [
+     "82.30",
+     "83.10"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 300,
+    "text": "25 or over 73.10 73.10",
+    "nums": [
+     "73.10",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 336,
+    "text": "Work-related Activity 29.05 29.05",
+    "nums": [
+     "29.05",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 337,
+    "text": "Support 36.20 36.55",
+    "nums": [
+     "36.20",
+     "36.55"
+    ]
+   },
+   "ib_longterm": {
+    "line": 400,
+    "text": "Long-term Incapacity Benefit 105.35 106.40",
+    "nums": [
+     "105.35",
+     "106.40"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 654,
+    "text": "Single 25 or over 317.82 317.82",
+    "nums": [
+     "317.82",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 664,
+    "text": "Limited Capability for Work amount 126.11 126.11",
+    "nums": [
+     "126.11",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 665,
+    "text": "Limited Capability for Work and Work-Related Activity amount 315.60 318.76",
+    "nums": [
+     "315.60",
+     "318.76"
+    ]
+   }
+  }
+ },
+ "rates/2018-19.txt": {
+  "kind": "pdf",
+  "prev": "2017-18",
+  "cur": "2018-19",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 83.10 85.60",
+    "nums": [
+     "83.10",
+     "85.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 55.65 57.30",
+    "nums": [
+     "55.65",
+     "57.30"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 157,
+    "text": "Highest 83.10 85.60",
+    "nums": [
+     "83.10",
+     "85.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 458,
+    "text": "Enhanced 83.10 85.60",
+    "nums": [
+     "83.10",
+     "85.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 236,
+    "text": "25 or over 73.10 73.10",
+    "nums": [
+     "73.10",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 267,
+    "text": "Work-related Activity 29.05 29.05",
+    "nums": [
+     "29.05",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 268,
+    "text": "Support 36.55 37.65",
+    "nums": [
+     "36.55",
+     "37.65"
+    ]
+   },
+   "ib_longterm": {
+    "line": 320,
+    "text": "Long-term Incapacity Benefit 106.40 109.60",
+    "nums": [
+     "106.40",
+     "109.60"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 524,
+    "text": "Single 25 or over 317.82 317.82",
+    "nums": [
+     "317.82",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 534,
+    "text": "Limited Capability for Work amount 126.11 126.11",
+    "nums": [
+     "126.11",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 535,
+    "text": "Limited Capability for Work and Work-Related Activity amount 318.76 328.32",
+    "nums": [
+     "318.76",
+     "328.32"
+    ]
+   }
+  }
+ },
+ "rates/html_2019-to-2020.txt": {
+  "kind": "html",
+  "prev": "2018-19",
+  "cur": "2019-20",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 85.60 | 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 57.30 | 58.70",
+    "nums": [
+     "57.30",
+     "58.70"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 134,
+    "text": "Highest | 85.60 | 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 503,
+    "text": "Enhanced | 85.60 | 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 213,
+    "text": "25 or over | 73.10 | 73.10",
+    "nums": [
+     "73.10",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 252,
+    "text": "Work-related activity | 29.05 | 29.05",
+    "nums": [
+     "29.05",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 253,
+    "text": "Support | 37.65 | 38.55",
+    "nums": [
+     "37.65",
+     "38.55"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 317,
+    "text": "Long-term Incapacity Benefit | 109.60 | 112.25",
+    "nums": [
+     "109.60",
+     "112.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 580,
+    "text": "Single 25 or over | 317.82 | 317.82",
+    "nums": [
+     "317.82",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 595,
+    "text": "Limited capability for work amount | 126.11 | 126.11",
+    "nums": [
+     "126.11",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 596,
+    "text": "Limited capability for work and work-related activity amount | 328.32 | 336.20",
+    "nums": [
+     "328.32",
+     "336.20"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2019-20.txt": {
+  "kind": "pdf",
+  "prev": "2018-19",
+  "cur": "2019-20",
+  "items": {
+   "aa_higher": {
+    "line": 8,
+    "text": "higher rate 85.60 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "aa_lower": {
+    "line": 9,
+    "text": "lower rate 57.30 58.70",
+    "nums": [
+     "57.30",
+     "58.70"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 206,
+    "text": "Highest 85.60 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 651,
+    "text": "Enhanced 85.60 87.65",
+    "nums": [
+     "85.60",
+     "87.65"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 314,
+    "text": "25 or over 73.10 73.10",
+    "nums": [
+     "73.10",
+     "73.10"
+    ]
+   },
+   "esa_wrac": {
+    "line": 356,
+    "text": "Work-related Activity 29.05 29.05",
+    "nums": [
+     "29.05",
+     "29.05"
+    ]
+   },
+   "esa_support": {
+    "line": 357,
+    "text": "Support 37.65 38.55",
+    "nums": [
+     "37.65",
+     "38.55"
+    ]
+   },
+   "ib_longterm": {
+    "line": 437,
+    "text": "Long-term Incapacity Benefit 109.60 112.25",
+    "nums": [
+     "109.60",
+     "112.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 756,
+    "text": "Single 25 or over 317.82 317.82",
+    "nums": [
+     "317.82",
+     "317.82"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 767,
+    "text": "Limited Capability for Work amount 126.11 126.11",
+    "nums": [
+     "126.11",
+     "126.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 768,
+    "text": "Limited Capability for Work and Work-Related Activity amount 328.32 336.20",
+    "nums": [
+     "328.32",
+     "336.20"
+    ]
+   }
+  }
+ },
+ "rates/html_2020-to-2021.txt": {
+  "kind": "html",
+  "prev": "2019-20",
+  "cur": "2020-21",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 87.65 | 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 58.70 | 59.70",
+    "nums": [
+     "58.70",
+     "59.70"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 130,
+    "text": "Highest | 87.65 | 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 490,
+    "text": "Enhanced | 87.65 | 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 205,
+    "text": "25 or over | 73.10 | 74.35",
+    "nums": [
+     "73.10",
+     "74.35"
+    ]
+   },
+   "esa_wrac": {
+    "line": 244,
+    "text": "Work-related activity | 29.05 | 29.55",
+    "nums": [
+     "29.05",
+     "29.55"
+    ]
+   },
+   "esa_support": {
+    "line": 245,
+    "text": "Support | 38.55 | 39.20",
+    "nums": [
+     "38.55",
+     "39.20"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 304,
+    "text": "Long-term Incapacity Benefit | 112.25 | 114.15",
+    "nums": [
+     "112.25",
+     "114.15"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 571,
+    "text": "Single 25 or over | 317.82 | 409.89*",
+    "nums": [
+     "317.82",
+     "409.89"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 586,
+    "text": "Limited capability for work amount | 126.11 | 128.25",
+    "nums": [
+     "126.11",
+     "128.25"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 587,
+    "text": "Limited capability for work and work-related activity amount | 336.20 | 341.92",
+    "nums": [
+     "336.20",
+     "341.92"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2020-21.txt": {
+  "kind": "pdf",
+  "prev": "2019-20",
+  "cur": "2020-21",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 87.65 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "aa_lower": null,
+   "dla_care_highest": {
+    "line": 136,
+    "text": "Highest 87.65 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 431,
+    "text": "Enhanced 87.65 89.15",
+    "nums": [
+     "87.65",
+     "89.15"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 212,
+    "text": "25 or over 73.10 74.35",
+    "nums": [
+     "73.10",
+     "74.35"
+    ]
+   },
+   "esa_wrac": {
+    "line": 243,
+    "text": "Work-related Activity 29.05 29.55",
+    "nums": [
+     "29.05",
+     "29.55"
+    ]
+   },
+   "esa_support": {
+    "line": 244,
+    "text": "Support 38.55 39.20",
+    "nums": [
+     "38.55",
+     "39.20"
+    ]
+   },
+   "ib_longterm": {
+    "line": 287,
+    "text": "Long-term Incapacity Benefit 112.25 114.15",
+    "nums": [
+     "112.25",
+     "114.15"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 500,
+    "text": "Single 25 or over 317.82 409.89*",
+    "nums": [
+     "317.82",
+     "409.89"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 511,
+    "text": "Limited Capability for Work amount 126.11 128.25",
+    "nums": [
+     "126.11",
+     "128.25"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 512,
+    "text": "Limited Capability for Work and Work-Related Activity amount 336.20 341.92",
+    "nums": [
+     "336.20",
+     "341.92"
+    ]
+   }
+  }
+ },
+ "rates/html_2021-to-2022.txt": {
+  "kind": "html",
+  "prev": "2020-21",
+  "cur": "2021-22",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 89.15 | 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 59.70 | 60.00",
+    "nums": [
+     "59.70",
+     "60.00"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 138,
+    "text": "Highest | 89.15 | 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 503,
+    "text": "Enhanced | 89.15 | 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 213,
+    "text": "25 or over | 74.35 | 74.70",
+    "nums": [
+     "74.35",
+     "74.70"
+    ]
+   },
+   "esa_wrac": {
+    "line": 252,
+    "text": "Work-related activity | 29.55 | 29.70",
+    "nums": [
+     "29.55",
+     "29.70"
+    ]
+   },
+   "esa_support": {
+    "line": 253,
+    "text": "Support | 39.20 | 39.40",
+    "nums": [
+     "39.20",
+     "39.40"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 317,
+    "text": "Long-term Incapacity Benefit | 114.15 | 114.70",
+    "nums": [
+     "114.15",
+     "114.70"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 584,
+    "text": "Single 25 or over | 409.89 | 411.51*",
+    "nums": [
+     "409.89",
+     "411.51"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 605,
+    "text": "Limited capability for work amount | 128.25 | 128.89",
+    "nums": [
+     "128.25",
+     "128.89"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 606,
+    "text": "Limited capability for work and work-related activity amount | 341.92 | 343.63",
+    "nums": [
+     "341.92",
+     "343.63"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2021-22.txt": {
+  "kind": "pdf",
+  "prev": "2020-21",
+  "cur": "2021-22",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 89.15 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 59.70 60.00",
+    "nums": [
+     "59.70",
+     "60.00"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 144,
+    "text": "Highest 89.15 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 445,
+    "text": "Enhanced 89.15 89.60",
+    "nums": [
+     "89.15",
+     "89.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 219,
+    "text": "25 or over 74.35 74.70",
+    "nums": [
+     "74.35",
+     "74.70"
+    ]
+   },
+   "esa_wrac": {
+    "line": 250,
+    "text": "Work-related Activity 29.55 29.70",
+    "nums": [
+     "29.55",
+     "29.70"
+    ]
+   },
+   "esa_support": {
+    "line": 251,
+    "text": "Support 39.20 39.40",
+    "nums": [
+     "39.20",
+     "39.40"
+    ]
+   },
+   "ib_longterm": {
+    "line": 301,
+    "text": "Long-term Incapacity Benefit 114.15 114.70",
+    "nums": [
+     "114.15",
+     "114.70"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 514,
+    "text": "Single 25 or over 409.89 411.51*",
+    "nums": [
+     "409.89",
+     "411.51"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 534,
+    "text": "Limited Capability for Work amount 128.25 128.89",
+    "nums": [
+     "128.25",
+     "128.89"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 535,
+    "text": "Limited Capability for Work and Work-Related Activity amount 341.92 343.63",
+    "nums": [
+     "341.92",
+     "343.63"
+    ]
+   }
+  }
+ },
+ "rates/html_2022-to-2023.txt": {
+  "kind": "html",
+  "prev": "2021-22",
+  "cur": "2022-23",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 89.60 | 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 60.00 | 61.85",
+    "nums": [
+     "60.00",
+     "61.85"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 138,
+    "text": "Highest | 89.60 | 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 503,
+    "text": "Enhanced | 89.60 | 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 213,
+    "text": "25 or over | 74.70 | 77.00",
+    "nums": [
+     "74.70",
+     "77.00"
+    ]
+   },
+   "esa_wrac": {
+    "line": 252,
+    "text": "Work-related activity | 29.70 | 30.60",
+    "nums": [
+     "29.70",
+     "30.60"
+    ]
+   },
+   "esa_support": {
+    "line": 253,
+    "text": "Support | 39.40 | 40.60",
+    "nums": [
+     "39.40",
+     "40.60"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 317,
+    "text": "Long-term Incapacity Benefit | 114.70 | 118.25",
+    "nums": [
+     "114.70",
+     "118.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 584,
+    "text": "Single 25 or over | 324.84 | 334.91",
+    "nums": [
+     "324.84",
+     "334.91"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 599,
+    "text": "Limited capability for work amount | 128.89 | 132.89",
+    "nums": [
+     "128.89",
+     "132.89"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 600,
+    "text": "Limited capability for work and work-related activity amount | 343.63 | 354.28",
+    "nums": [
+     "343.63",
+     "354.28"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2022-23.txt": {
+  "kind": "pdf",
+  "prev": "2021-22",
+  "cur": "2022-23",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 89.60 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 60.00 61.85",
+    "nums": [
+     "60.00",
+     "61.85"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 150,
+    "text": "Highest 89.60 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 454,
+    "text": "Enhanced 89.60 92.40",
+    "nums": [
+     "89.60",
+     "92.40"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 226,
+    "text": "25 or over 74.70 77.00",
+    "nums": [
+     "74.70",
+     "77.00"
+    ]
+   },
+   "esa_wrac": {
+    "line": 257,
+    "text": "Work-related Activity 29.70 30.60",
+    "nums": [
+     "29.70",
+     "30.60"
+    ]
+   },
+   "esa_support": {
+    "line": 258,
+    "text": "Support 39.40 40.60",
+    "nums": [
+     "39.40",
+     "40.60"
+    ]
+   },
+   "ib_longterm": {
+    "line": 310,
+    "text": "Long-term Incapacity Benefit 114.70 118.25",
+    "nums": [
+     "114.70",
+     "118.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 523,
+    "text": "Single 25 or over 324.84 334.91",
+    "nums": [
+     "324.84",
+     "334.91"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 534,
+    "text": "Limited Capability for Work amount 128.89 132.89",
+    "nums": [
+     "128.89",
+     "132.89"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 535,
+    "text": "Limited Capability for Work and Work-Related Activity amount 343.63 354.28",
+    "nums": [
+     "343.63",
+     "354.28"
+    ]
+   }
+  }
+ },
+ "rates/html_2023-to-2024.txt": {
+  "kind": "html",
+  "prev": "2022-23",
+  "cur": "2023-24",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 92.40 | 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 61.85 | 68.10",
+    "nums": [
+     "61.85",
+     "68.10"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 137,
+    "text": "Highest | 92.40 | 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 502,
+    "text": "Enhanced | 92.40 | 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 211,
+    "text": "25 or over | 77.00 | 84.80",
+    "nums": [
+     "77.00",
+     "84.80"
+    ]
+   },
+   "esa_wrac": {
+    "line": 250,
+    "text": "Work-related Activity | 30.60 | 33.70",
+    "nums": [
+     "30.60",
+     "33.70"
+    ]
+   },
+   "esa_support": {
+    "line": 251,
+    "text": "Support | 40.60 | 44.70",
+    "nums": [
+     "40.60",
+     "44.70"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 316,
+    "text": "Long-term Incapacity Benefit | 118.25 | 130.20",
+    "nums": [
+     "118.25",
+     "130.20"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 583,
+    "text": "Single 25 or over | 334.91 | 368.74",
+    "nums": [
+     "334.91",
+     "368.74"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 598,
+    "text": "Limited Capability for Work amount | 132.89 | 146.31",
+    "nums": [
+     "132.89",
+     "146.31"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 599,
+    "text": "Limited Capability for Work and Work-Related Activity amount | 354.28 | 390.06",
+    "nums": [
+     "354.28",
+     "390.06"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2023-24.txt": {
+  "kind": "pdf",
+  "prev": "2022-23",
+  "cur": "2023-24",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 92.40 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 61.85 68.10",
+    "nums": [
+     "61.85",
+     "68.10"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 144,
+    "text": "Highest 92.40 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 446,
+    "text": "Enhanced 92.40 101.75",
+    "nums": [
+     "92.40",
+     "101.75"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 219,
+    "text": "25 or over 77.00 84.80",
+    "nums": [
+     "77.00",
+     "84.80"
+    ]
+   },
+   "esa_wrac": {
+    "line": 250,
+    "text": "Work-related Activity 30.60 33.70",
+    "nums": [
+     "30.60",
+     "33.70"
+    ]
+   },
+   "esa_support": {
+    "line": 251,
+    "text": "Support 40.60 44.70",
+    "nums": [
+     "40.60",
+     "44.70"
+    ]
+   },
+   "ib_longterm": {
+    "line": 302,
+    "text": "Long-term Incapacity Benefit 118.25 130.20",
+    "nums": [
+     "118.25",
+     "130.20"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 515,
+    "text": "Single 25 or over 334.91 368.74",
+    "nums": [
+     "334.91",
+     "368.74"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 526,
+    "text": "Limited Capability for Work amount 132.89 146.31",
+    "nums": [
+     "132.89",
+     "146.31"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 527,
+    "text": "Limited Capability for Work and Work-Related Activity amount 354.28 390.06",
+    "nums": [
+     "354.28",
+     "390.06"
+    ]
+   }
+  }
+ },
+ "rates/html_2024-to-2025.txt": {
+  "kind": "html",
+  "prev": "2023-24",
+  "cur": "2024-25",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 101.75 | 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 68.10 | 72.65",
+    "nums": [
+     "68.10",
+     "72.65"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 117,
+    "text": "Highest | 101.75 | 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 394,
+    "text": "Enhanced | 101.75 | 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "esa_pa_25plus": null,
+   "esa_wrac": {
+    "line": 210,
+    "text": "Work-related activity | 33.70 | 35.95",
+    "nums": [
+     "33.70",
+     "35.95"
+    ]
+   },
+   "esa_support": {
+    "line": 211,
+    "text": "Support | 44.70 | 47.70",
+    "nums": [
+     "44.70",
+     "47.70"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 254,
+    "text": "Long-term Incapacity Benefit | 130.20 | 138.90",
+    "nums": [
+     "130.20",
+     "138.90"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 466,
+    "text": "Single 25 or over | 368.74 | 393.45",
+    "nums": [
+     "368.74",
+     "393.45"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 475,
+    "text": "Limited capability for work amount | 146.31 | 156.11",
+    "nums": [
+     "146.31",
+     "156.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 476,
+    "text": "Limited capability for work and work-related activity amount | 390.06 | 416.19",
+    "nums": [
+     "390.06",
+     "416.19"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2024-25.txt": {
+  "kind": "pdf",
+  "prev": "2023-24",
+  "cur": "2024-25",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "higher rate 101.75 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "lower rate 68.10 72.65",
+    "nums": [
+     "68.10",
+     "72.65"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 232,
+    "text": "Highest 101.75 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 664,
+    "text": "Enhanced 101.75 108.55",
+    "nums": [
+     "101.75",
+     "108.55"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 329,
+    "text": "25 or over 84.80 90.50",
+    "nums": [
+     "84.80",
+     "90.50"
+    ]
+   },
+   "esa_wrac": {
+    "line": 372,
+    "text": "Work-related Activity 33.70 35.95",
+    "nums": [
+     "33.70",
+     "35.95"
+    ]
+   },
+   "esa_support": {
+    "line": 373,
+    "text": "Support 44.70 47.70",
+    "nums": [
+     "44.70",
+     "47.70"
+    ]
+   },
+   "ib_longterm": {
+    "line": 453,
+    "text": "Long-term Incapacity Benefit 130.20 138.90",
+    "nums": [
+     "130.20",
+     "138.90"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 774,
+    "text": "Single 25 or over 368.74 393.45",
+    "nums": [
+     "368.74",
+     "393.45"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 786,
+    "text": "Limited Capability for Work amount 146.31 156.11",
+    "nums": [
+     "146.31",
+     "156.11"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 787,
+    "text": "Limited Capability for Work and Work-Related Activity amount 390.06 416.19",
+    "nums": [
+     "390.06",
+     "416.19"
+    ]
+   }
+  }
+ },
+ "rates/html_2025-to-2026.txt": {
+  "kind": "html",
+  "prev": "2024-25",
+  "cur": "2025-26",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 108.55 | 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 72.65 | 73.90",
+    "nums": [
+     "72.65",
+     "73.90"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 122,
+    "text": "Highest | 108.55 | 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 405,
+    "text": "Enhanced | 108.55 | 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "esa_pa_25plus": null,
+   "esa_wrac": {
+    "line": 216,
+    "text": "Work-related activity | 35.95 | 36.55",
+    "nums": [
+     "35.95",
+     "36.55"
+    ]
+   },
+   "esa_support": {
+    "line": 217,
+    "text": "Support | 47.70 | 48.50",
+    "nums": [
+     "47.70",
+     "48.50"
+    ]
+   },
+   "esa_ir_pa_25plus": null,
+   "esa_ir_wrac": null,
+   "esa_ir_support": null,
+   "ib_longterm": {
+    "line": 261,
+    "text": "Long-term Incapacity Benefit | 138.90 | 141.25",
+    "nums": [
+     "138.90",
+     "141.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 478,
+    "text": "Single 25 or over | 393.45 | 400.14",
+    "nums": [
+     "393.45",
+     "400.14"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 487,
+    "text": "Limited Capability for Work amount | 156.11 | 158.76",
+    "nums": [
+     "156.11",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 488,
+    "text": "Limited Capability for Work and Work-Related Activity amount | 416.19 | 423.27",
+    "nums": [
+     "416.19",
+     "423.27"
+    ]
+   },
+   "uc_lcwra_protected_month": null
+  }
+ },
+ "rates/2025-26.txt": {
+  "kind": "pdf",
+  "prev": "2024-25",
+  "cur": "2025-26",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 108.55 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 72.65 73.90",
+    "nums": [
+     "72.65",
+     "73.90"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 150,
+    "text": "Highest 108.55 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 450,
+    "text": "Enhanced 108.55 110.40",
+    "nums": [
+     "108.55",
+     "110.40"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 222,
+    "text": "25 or over 90.50 92.05",
+    "nums": [
+     "90.50",
+     "92.05"
+    ]
+   },
+   "esa_wrac": {
+    "line": 253,
+    "text": "Work-related Activity 35.95 36.55",
+    "nums": [
+     "35.95",
+     "36.55"
+    ]
+   },
+   "esa_support": {
+    "line": 254,
+    "text": "Support 47.70 48.50",
+    "nums": [
+     "47.70",
+     "48.50"
+    ]
+   },
+   "ib_longterm": {
+    "line": 306,
+    "text": "Long-term Incapacity Benefit 138.90 141.25",
+    "nums": [
+     "138.90",
+     "141.25"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 519,
+    "text": "Single 25 or over 393.45 400.14",
+    "nums": [
+     "393.45",
+     "400.14"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 530,
+    "text": "Limited Capability for Work amount 156.11 158.76",
+    "nums": [
+     "156.11",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 531,
+    "text": "Limited Capability for Work and Work-Related Activity amount 416.19 423.27",
+    "nums": [
+     "416.19",
+     "423.27"
+    ]
+   }
+  }
+ },
+ "rates/html_2026-to-2027.txt": {
+  "kind": "html",
+  "prev": "2025-26",
+  "cur": "2026-27",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 110.40 | 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 73.90 | 76.70",
+    "nums": [
+     "73.90",
+     "76.70"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 120,
+    "text": "Highest | 110.40 | 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 440,
+    "text": "Enhanced | 110.40 | 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 185,
+    "text": "25 or over | 92.05 | 95.55",
+    "nums": [
+     "92.05",
+     "95.55"
+    ]
+   },
+   "esa_wrac": {
+    "line": 190,
+    "text": "Work-related activity | 36.55 | 37.95",
+    "nums": [
+     "36.55",
+     "37.95"
+    ]
+   },
+   "esa_support": {
+    "line": 191,
+    "text": "Support | 48.50 | 50.35",
+    "nums": [
+     "48.50",
+     "50.35"
+    ]
+   },
+   "esa_ir_pa_25plus": {
+    "line": 195,
+    "text": "25 or over | 92.05 | 97.75",
+    "nums": [
+     "92.05",
+     "97.75"
+    ]
+   },
+   "esa_ir_wrac": {
+    "line": 226,
+    "text": "Work-related Activity | 36.55 | 36.55",
+    "nums": [
+     "36.55",
+     "36.55"
+    ]
+   },
+   "esa_ir_support": {
+    "line": 227,
+    "text": "Support | 48.50 | 48.50",
+    "nums": [
+     "48.50",
+     "48.50"
+    ]
+   },
+   "ib_longterm": {
+    "line": 278,
+    "text": "Long-term Incapacity Benefit | 141.25 | 146.60",
+    "nums": [
+     "141.25",
+     "146.60"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 521,
+    "text": "Single 25 or over | 400.14 | 424.90",
+    "nums": [
+     "400.14",
+     "424.90"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 532,
+    "text": "Limited Capability for Work amount | 158.76 | 158.76",
+    "nums": [
+     "158.76",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 534,
+    "text": "Limited Capability for Work and Work-Related Activity amount | 423.27 | 217.26",
+    "nums": [
+     "423.27",
+     "217.26"
+    ]
+   },
+   "uc_lcwra_protected_month": {
+    "line": 535,
+    "text": "Limited Capability for Work and Work-Related Activity amount (Pre-2026 claimant, severe conditions criteria claimant or claimant who is terminally ill) | 423.27 | 429.80",
+    "nums": [
+     "423.27",
+     "429.80"
+    ]
+   }
+  }
+ },
+ "rates/2026-27.txt": {
+  "kind": "pdf",
+  "prev": "2025-26",
+  "cur": "2026-27",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 110.40 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 73.90 76.70",
+    "nums": [
+     "73.90",
+     "76.70"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 153,
+    "text": "Highest 110.40 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 479,
+    "text": "Enhanced 110.40 114.60",
+    "nums": [
+     "110.40",
+     "114.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 230,
+    "text": "25 or over 92.05 95.55",
+    "nums": [
+     "92.05",
+     "95.55"
+    ]
+   },
+   "esa_wrac": {
+    "line": 235,
+    "text": "Work-related Activity 36.55 37.95",
+    "nums": [
+     "36.55",
+     "37.95"
+    ]
+   },
+   "esa_support": {
+    "line": 236,
+    "text": "Support 48.50 50.35",
+    "nums": [
+     "48.50",
+     "50.35"
+    ]
+   },
+   "ib_longterm": {
+    "line": 329,
+    "text": "Long-term Incapacity Benefit 141.25 146.60",
+    "nums": [
+     "141.25",
+     "146.60"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 551,
+    "text": "Single 25 or over 400.14 424.90",
+    "nums": [
+     "400.14",
+     "424.90"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 564,
+    "text": "Limited Capability for Work amount 158.76 158.76",
+    "nums": [
+     "158.76",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 565,
+    "text": "Limited Capability for Work and Work-Related Activity amount 423.27 217.26",
+    "nums": [
+     "423.27",
+     "217.26"
+    ]
+   }
+  }
+ },
+ "rates/html_2027-to-2028.txt": {
+  "kind": "html",
+  "prev": "2026-27",
+  "cur": "2027-28",
+  "items": {
+   "aa_higher": {
+    "line": 9,
+    "text": "Higher rate | 114.60 | 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 10,
+    "text": "Lower rate | 76.70 | 79.40",
+    "nums": [
+     "76.70",
+     "79.40"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 120,
+    "text": "Highest | 114.60 | 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 400,
+    "text": "Enhanced | 114.60 | 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 186,
+    "text": "25 or over | 95.55 | 98.90",
+    "nums": [
+     "95.55",
+     "98.90"
+    ]
+   },
+   "esa_wrac": {
+    "line": 191,
+    "text": "Work-related Activity | 37.95 | 39.30",
+    "nums": [
+     "37.95",
+     "39.30"
+    ]
+   },
+   "esa_support": {
+    "line": 192,
+    "text": "Support | 50.35 | 52.10",
+    "nums": [
+     "50.35",
+     "52.10"
+    ]
+   },
+   "esa_ir_pa_25plus": {
+    "line": 196,
+    "text": "25 or over | 97.75 | 102.93",
+    "nums": [
+     "97.75",
+     "102.93"
+    ]
+   },
+   "esa_ir_wrac": {
+    "line": 227,
+    "text": "Work-related Activity | 36.55 | 36.55",
+    "nums": [
+     "36.55",
+     "36.55"
+    ]
+   },
+   "esa_ir_support": {
+    "line": 228,
+    "text": "Support | 48.50 | 48.92",
+    "nums": [
+     "48.50",
+     "48.92"
+    ]
+   },
+   "ib_longterm": {
+    "line": 279,
+    "text": "Long-term Incapacity Benefit | 146.60 | 151.75",
+    "nums": [
+     "146.60",
+     "151.75"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 481,
+    "text": "Single 25 or over | 424.90 | 443.21",
+    "nums": [
+     "424.90",
+     "443.21"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 492,
+    "text": "Limited Capability for Work amount | 158.76 | 158.76",
+    "nums": [
+     "158.76",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 494,
+    "text": "Limited Capability for Work and Work-Related Activity amount | 217.26 | 217.26",
+    "nums": [
+     "217.26",
+     "217.26"
+    ]
+   },
+   "uc_lcwra_protected_month": {
+    "line": 495,
+    "text": "Limited Capability for Work and Work-Related Activity amount (pre-2026 claimant, severe conditions criteria claimant or claimant who is terminally ill) | 429.80 | 441.41",
+    "nums": [
+     "429.80",
+     "441.41"
+    ]
+   }
+  }
+ },
+ "rates/2027-28.txt": {
+  "kind": "pdf",
+  "prev": "2026-27",
+  "cur": "2027-28",
+  "items": {
+   "aa_higher": {
+    "line": 6,
+    "text": "higher rate 114.60 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "aa_lower": {
+    "line": 7,
+    "text": "lower rate 76.70 79.40",
+    "nums": [
+     "76.70",
+     "79.40"
+    ]
+   },
+   "dla_care_highest": {
+    "line": 148,
+    "text": "Highest 114.60 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "pip_dl_enhanced": {
+    "line": 425,
+    "text": "Enhanced 114.60 118.60",
+    "nums": [
+     "114.60",
+     "118.60"
+    ]
+   },
+   "esa_pa_25plus": {
+    "line": 218,
+    "text": "25 or over 95.55 98.90",
+    "nums": [
+     "95.55",
+     "98.90"
+    ]
+   },
+   "esa_wrac": {
+    "line": 223,
+    "text": "Work-related Activity 37.95 39.30",
+    "nums": [
+     "37.95",
+     "39.30"
+    ]
+   },
+   "esa_support": {
+    "line": 224,
+    "text": "Support 50.35 52.10",
+    "nums": [
+     "50.35",
+     "52.10"
+    ]
+   },
+   "ib_longterm": {
+    "line": 313,
+    "text": "Long-term Incapacity Benefit 146.60 151.75",
+    "nums": [
+     "146.60",
+     "151.75"
+    ]
+   },
+   "uc_sa_single_25plus_month": {
+    "line": 496,
+    "text": "Single 25 or over 424.90 443.21",
+    "nums": [
+     "424.90",
+     "443.21"
+    ]
+   },
+   "uc_lcw_month": {
+    "line": 506,
+    "text": "Limited Capability for Work amount 158.76 158.76",
+    "nums": [
+     "158.76",
+     "158.76"
+    ]
+   },
+   "uc_lcwra_month": {
+    "line": 507,
+    "text": "Limited Capability for Work and Work-Related Activity amount 217.26 217.26",
+    "nums": [
+     "217.26",
+     "217.26"
+    ]
+   }
+  }
+ }
+}

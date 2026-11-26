@@ -1,0 +1,970 @@
+{
+  "type": "bar",
+  "title": "Figure 1: National sickness and disability benefits open to new claims, by type, 1911 to 2026",
+  "subtitle": "Number of benefits open to new claims in Great Britain on 1 July each year",
+  "xKey": "year",
+  "series": [
+    {
+      "key": "out_of_work",
+      "name": "Out-of-work sickness and incapacity",
+      "color": "primary"
+    },
+    {
+      "key": "in_work",
+      "name": "In-work support for disabled workers",
+      "color": "secondary"
+    },
+    {
+      "key": "extra_costs",
+      "name": "Extra costs of disability",
+      "color": "tertiary"
+    },
+    {
+      "key": "industrial",
+      "name": "Industrial injury",
+      "color": "quaternary"
+    },
+    {
+      "key": "employer",
+      "name": "Employer-paid sick pay",
+      "color": "quinary"
+    }
+  ],
+  "data": [
+    {
+      "year": "1911",
+      "out_of_work": 0,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1912",
+      "out_of_work": 0,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1913",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1914",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1915",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1916",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1917",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1918",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1919",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1920",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1921",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1922",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1923",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1924",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1925",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1926",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1927",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1928",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1929",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1930",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1931",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1932",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1933",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1934",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1935",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1936",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1937",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1938",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1939",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1940",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1941",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1942",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1943",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1944",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1945",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1946",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1947",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1948",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 0,
+      "employer": 0
+    },
+    {
+      "year": "1949",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1950",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1951",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1952",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1953",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1954",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1955",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1956",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1957",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1958",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1959",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1960",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1961",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1962",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1963",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1964",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1965",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1966",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1967",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1968",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1969",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1970",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1971",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 0,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1972",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 1,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1973",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 1,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1974",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 1,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1975",
+      "out_of_work": 2,
+      "in_work": 0,
+      "extra_costs": 1,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1976",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1977",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1978",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1979",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1980",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1981",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1982",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 2,
+      "employer": 0
+    },
+    {
+      "year": "1983",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1984",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1985",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1986",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1987",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1988",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1989",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1990",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1991",
+      "out_of_work": 3,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1992",
+      "out_of_work": 3,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1993",
+      "out_of_work": 3,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1994",
+      "out_of_work": 3,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1995",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1996",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1997",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1998",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "1999",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2000",
+      "out_of_work": 2,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2001",
+      "out_of_work": 1,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2002",
+      "out_of_work": 1,
+      "in_work": 1,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2003",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2004",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2005",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2006",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2007",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2008",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2009",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2010",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2011",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2012",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 2,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2013",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2014",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2015",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2016",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2017",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2018",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2019",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2020",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2021",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2022",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2023",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2024",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2025",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    },
+    {
+      "year": "2026",
+      "out_of_work": 1,
+      "in_work": 0,
+      "extra_costs": 3,
+      "industrial": 1,
+      "employer": 1
+    }
+  ],
+  "stacked": true,
+  "valueLabels": false,
+  "yLabel": "Benefits",
+  "format": {
+    "decimals": 0
+  },
+  "source": "Table 1; PolicyEngine count"
+}

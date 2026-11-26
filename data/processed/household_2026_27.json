@@ -1,0 +1,17 @@
+{
+  "pre_2026_claim": {
+    "standard_allowance_month": 338.58,
+    "health_element_month": 429.8,
+    "uc_year": 9220.56
+  },
+  "new_claim_from_april_2026": {
+    "standard_allowance_month": 338.58,
+    "health_element_month": 217.26,
+    "uc_year": 6670.08
+  },
+  "milburn_no_health_element": {
+    "standard_allowance_month": 338.58,
+    "health_element_month": 0.0,
+    "uc_year": 4062.96
+  }
+}

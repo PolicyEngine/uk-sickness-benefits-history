@@ -1,0 +1,512 @@
+{
+  "type": "bar",
+  "title": "Figure 2: Spending on sickness and disability benefits as a share of GDP, 1948-49 to 2025-26",
+  "subtitle": "Great Britain; England and Wales for AA, DLA, PIP, SDA and IIDB from 2020-21",
+  "xKey": "year",
+  "series": [
+    {
+      "key": "incapacity",
+      "name": "Sickness, invalidity, incapacity, SDA and ESA",
+      "color": "primary"
+    },
+    {
+      "key": "uc_health",
+      "name": "UC for people with health conditions (from 2019-20)",
+      "color": "secondary"
+    },
+    {
+      "key": "extra_costs",
+      "name": "Extra costs: AA, Mobility Allowance, DLA and PIP",
+      "color": "tertiary"
+    },
+    {
+      "key": "industrial",
+      "name": "Industrial injuries (from 1970-71)",
+      "color": "quaternary"
+    },
+    {
+      "key": "ssp",
+      "name": "Statutory Sick Pay paid by DWP",
+      "color": "quinary"
+    }
+  ],
+  "data": [
+    {
+      "year": "1948-49",
+      "incapacity": 0.381
+    },
+    {
+      "year": "1949-50",
+      "incapacity": 0.538
+    },
+    {
+      "year": "1950-51",
+      "incapacity": 0.538
+    },
+    {
+      "year": "1951-52",
+      "incapacity": 0.443
+    },
+    {
+      "year": "1952-53",
+      "incapacity": 0.51
+    },
+    {
+      "year": "1953-54",
+      "incapacity": 0.509
+    },
+    {
+      "year": "1954-55",
+      "incapacity": 0.48
+    },
+    {
+      "year": "1955-56",
+      "incapacity": 0.509
+    },
+    {
+      "year": "1956-57",
+      "incapacity": 0.457
+    },
+    {
+      "year": "1957-58",
+      "incapacity": 0.495
+    },
+    {
+      "year": "1958-59",
+      "incapacity": 0.572
+    },
+    {
+      "year": "1959-60",
+      "incapacity": 0.525
+    },
+    {
+      "year": "1960-61",
+      "incapacity": 0.507
+    },
+    {
+      "year": "1961-62",
+      "incapacity": 0.549
+    },
+    {
+      "year": "1962-63",
+      "incapacity": 0.548
+    },
+    {
+      "year": "1963-64",
+      "incapacity": 0.599
+    },
+    {
+      "year": "1964-65",
+      "incapacity": 0.576
+    },
+    {
+      "year": "1965-66",
+      "incapacity": 0.663
+    },
+    {
+      "year": "1966-67",
+      "incapacity": 0.655
+    },
+    {
+      "year": "1967-68",
+      "incapacity": 0.759
+    },
+    {
+      "year": "1968-69",
+      "incapacity": 0.745
+    },
+    {
+      "year": "1969-70",
+      "incapacity": 0.753
+    },
+    {
+      "year": "1970-71",
+      "incapacity": 0.647,
+      "industrial": 0.133
+    },
+    {
+      "year": "1971-72",
+      "incapacity": 0.64,
+      "extra_costs": 0.009,
+      "industrial": 0.13
+    },
+    {
+      "year": "1972-73",
+      "incapacity": 0.658,
+      "extra_costs": 0.031,
+      "industrial": 0.125
+    },
+    {
+      "year": "1973-74",
+      "incapacity": 0.661,
+      "extra_costs": 0.043,
+      "industrial": 0.125
+    },
+    {
+      "year": "1974-75",
+      "incapacity": 0.677,
+      "extra_costs": 0.064,
+      "industrial": 0.133
+    },
+    {
+      "year": "1975-76",
+      "incapacity": 0.732,
+      "extra_costs": 0.08,
+      "industrial": 0.142
+    },
+    {
+      "year": "1976-77",
+      "incapacity": 0.769,
+      "extra_costs": 0.095,
+      "industrial": 0.138
+    },
+    {
+      "year": "1977-78",
+      "incapacity": 0.801,
+      "extra_costs": 0.112,
+      "industrial": 0.135
+    },
+    {
+      "year": "1978-79",
+      "incapacity": 0.834,
+      "extra_costs": 0.112,
+      "industrial": 0.132
+    },
+    {
+      "year": "1979-80",
+      "incapacity": 0.746,
+      "extra_costs": 0.12,
+      "industrial": 0.123
+    },
+    {
+      "year": "1980-81",
+      "incapacity": 0.715,
+      "extra_costs": 0.144,
+      "industrial": 0.123
+    },
+    {
+      "year": "1981-82",
+      "incapacity": 0.73,
+      "extra_costs": 0.168,
+      "industrial": 0.123
+    },
+    {
+      "year": "1982-83",
+      "incapacity": 0.702,
+      "extra_costs": 0.195,
+      "industrial": 0.122
+    },
+    {
+      "year": "1983-84",
+      "incapacity": 0.647,
+      "extra_costs": 0.223,
+      "industrial": 0.119,
+      "ssp": 0.139
+    },
+    {
+      "year": "1984-85",
+      "incapacity": 0.687,
+      "extra_costs": 0.241,
+      "industrial": 0.114,
+      "ssp": 0.131
+    },
+    {
+      "year": "1985-86",
+      "incapacity": 0.681,
+      "extra_costs": 0.261,
+      "industrial": 0.111,
+      "ssp": 0.128
+    },
+    {
+      "year": "1986-87",
+      "incapacity": 0.688,
+      "extra_costs": 0.283,
+      "industrial": 0.111,
+      "ssp": 0.166
+    },
+    {
+      "year": "1987-88",
+      "incapacity": 0.674,
+      "extra_costs": 0.291,
+      "industrial": 0.1,
+      "ssp": 0.164
+    },
+    {
+      "year": "1988-89",
+      "incapacity": 0.676,
+      "extra_costs": 0.293,
+      "industrial": 0.09,
+      "ssp": 0.157
+    },
+    {
+      "year": "1989-90",
+      "incapacity": 0.694,
+      "extra_costs": 0.305,
+      "industrial": 0.084,
+      "ssp": 0.15
+    },
+    {
+      "year": "1990-91",
+      "incapacity": 0.745,
+      "extra_costs": 0.332,
+      "industrial": 0.086,
+      "ssp": 0.138
+    },
+    {
+      "year": "1991-92",
+      "incapacity": 0.887,
+      "extra_costs": 0.386,
+      "industrial": 0.091,
+      "ssp": 0.109
+    },
+    {
+      "year": "1992-93",
+      "incapacity": 0.973,
+      "extra_costs": 0.485,
+      "industrial": 0.09,
+      "ssp": 0.093
+    },
+    {
+      "year": "1993-94",
+      "incapacity": 1.039,
+      "extra_costs": 0.583,
+      "industrial": 0.088,
+      "ssp": 0.084
+    },
+    {
+      "year": "1994-95",
+      "incapacity": 1.071,
+      "extra_costs": 0.618,
+      "industrial": 0.086,
+      "ssp": 0.01
+    },
+    {
+      "year": "1995-96",
+      "incapacity": 1.007,
+      "extra_costs": 0.692,
+      "industrial": 0.084,
+      "ssp": 0.004
+    },
+    {
+      "year": "1996-97",
+      "incapacity": 0.925,
+      "extra_costs": 0.744,
+      "industrial": 0.08,
+      "ssp": 0.011
+    },
+    {
+      "year": "1997-98",
+      "incapacity": 0.867,
+      "extra_costs": 0.77,
+      "industrial": 0.077,
+      "ssp": 0.003
+    },
+    {
+      "year": "1998-99",
+      "incapacity": 0.812,
+      "extra_costs": 0.788,
+      "industrial": 0.075,
+      "ssp": 0.003
+    },
+    {
+      "year": "1999-00",
+      "incapacity": 0.735,
+      "extra_costs": 0.8,
+      "industrial": 0.071,
+      "ssp": 0.006
+    },
+    {
+      "year": "2000-01",
+      "incapacity": 0.696,
+      "extra_costs": 0.805,
+      "industrial": 0.068,
+      "ssp": 0.006
+    },
+    {
+      "year": "2001-02",
+      "incapacity": 0.672,
+      "extra_costs": 0.837,
+      "industrial": 0.067,
+      "ssp": 0.006
+    },
+    {
+      "year": "2002-03",
+      "incapacity": 0.638,
+      "extra_costs": 0.851,
+      "industrial": 0.065,
+      "ssp": 0.006
+    },
+    {
+      "year": "2003-04",
+      "incapacity": 0.6,
+      "extra_costs": 0.864,
+      "industrial": 0.061,
+      "ssp": 0.006
+    },
+    {
+      "year": "2004-05",
+      "incapacity": 0.563,
+      "extra_costs": 0.873,
+      "industrial": 0.059,
+      "ssp": 0.003
+    },
+    {
+      "year": "2005-06",
+      "incapacity": 0.53,
+      "extra_costs": 0.881,
+      "industrial": 0.055,
+      "ssp": 0.003
+    },
+    {
+      "year": "2006-07",
+      "incapacity": 0.5,
+      "extra_costs": 0.891,
+      "industrial": 0.053,
+      "ssp": 0.003
+    },
+    {
+      "year": "2007-08",
+      "incapacity": 0.481,
+      "extra_costs": 0.91,
+      "industrial": 0.051,
+      "ssp": 0.003
+    },
+    {
+      "year": "2008-09",
+      "incapacity": 0.473,
+      "extra_costs": 0.958,
+      "industrial": 0.051,
+      "ssp": 0.003
+    },
+    {
+      "year": "2009-10",
+      "incapacity": 0.529,
+      "extra_costs": 1.057,
+      "industrial": 0.054,
+      "ssp": 0.003
+    },
+    {
+      "year": "2010-11",
+      "incapacity": 0.531,
+      "extra_costs": 1.047,
+      "industrial": 0.054,
+      "ssp": 0.003
+    },
+    {
+      "year": "2011-12",
+      "incapacity": 0.557,
+      "extra_costs": 1.065,
+      "industrial": 0.053,
+      "ssp": 0.003
+    },
+    {
+      "year": "2012-13",
+      "incapacity": 0.631,
+      "extra_costs": 1.091,
+      "industrial": 0.052,
+      "ssp": 0.003
+    },
+    {
+      "year": "2013-14",
+      "incapacity": 0.689,
+      "extra_costs": 1.064,
+      "industrial": 0.05,
+      "ssp": 0.003
+    },
+    {
+      "year": "2014-15",
+      "incapacity": 0.731,
+      "extra_costs": 1.101,
+      "industrial": 0.048,
+      "ssp": 0.0
+    },
+    {
+      "year": "2015-16",
+      "incapacity": 0.762,
+      "extra_costs": 1.118,
+      "industrial": 0.046,
+      "ssp": 0.0
+    },
+    {
+      "year": "2016-17",
+      "incapacity": 0.744,
+      "extra_costs": 1.093,
+      "industrial": 0.042,
+      "ssp": 0.0
+    },
+    {
+      "year": "2017-18",
+      "incapacity": 0.732,
+      "extra_costs": 1.114,
+      "industrial": 0.04,
+      "ssp": 0.0
+    },
+    {
+      "year": "2018-19",
+      "incapacity": 0.694,
+      "extra_costs": 1.115,
+      "industrial": 0.038,
+      "ssp": 0.0
+    },
+    {
+      "year": "2019-20",
+      "incapacity": 0.616,
+      "uc_health": 0.142,
+      "extra_costs": 1.133,
+      "industrial": 0.037,
+      "ssp": 0.0
+    },
+    {
+      "year": "2020-21",
+      "incapacity": 0.638,
+      "uc_health": 0.271,
+      "extra_costs": 1.177,
+      "industrial": 0.034,
+      "ssp": 0.002
+    },
+    {
+      "year": "2021-22",
+      "incapacity": 0.531,
+      "uc_health": 0.335,
+      "extra_costs": 1.095,
+      "industrial": 0.029,
+      "ssp": 0.003
+    },
+    {
+      "year": "2022-23",
+      "incapacity": 0.462,
+      "uc_health": 0.361,
+      "extra_costs": 1.113,
+      "industrial": 0.026
+    },
+    {
+      "year": "2023-24",
+      "incapacity": 0.445,
+      "uc_health": 0.464,
+      "extra_costs": 1.268,
+      "industrial": 0.026
+    },
+    {
+      "year": "2024-25",
+      "incapacity": 0.422,
+      "uc_health": 0.588,
+      "extra_costs": 1.412,
+      "industrial": 0.026
+    },
+    {
+      "year": "2025-26",
+      "incapacity": 0.233,
+      "uc_health": 0.806,
+      "extra_costs": 1.474,
+      "industrial": 0.024
+    }
+  ],
+  "stacked": true,
+  "valueLabels": false,
+  "yLabel": "% of GDP",
+  "format": {
+    "decimals": 2,
+    "suffix": "%"
+  },
+  "source": "DWP benefit expenditure and caseload tables, Autumn Budget 2026, Table 1a; OBR public finances databank, October 2026 (GDP, BKTL); PolicyEngine calculation"
+}
